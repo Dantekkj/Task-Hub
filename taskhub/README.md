@@ -1,4 +1,4 @@
-# TaskHub
+# Checkpoint
 
 Sistema de gestão para trabalhadores autônomos e equipes.
 
